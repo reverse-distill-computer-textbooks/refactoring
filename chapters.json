@@ -1,0 +1,62 @@
+[
+  {
+    "title": "1. Refactoring: A First Example",
+    "file": "chapters/ch-01.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "2. Principles in Refactoring",
+    "file": "chapters/ch-02.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "3. Bad Smells in Code",
+    "file": "chapters/ch-03.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "4. Building Tests",
+    "file": "chapters/ch-04.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "5. Introducing the Catalog",
+    "file": "chapters/ch-05.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "6. A First Set of Refactorings",
+    "file": "chapters/ch-06.md",
+    "part": "Printed catalog"
+  },
+  {
+    "title": "7. Encapsulation",
+    "file": "chapters/ch-07.md",
+    "part": "Printed catalog"
+  },
+  {
+    "title": "8. Moving Features",
+    "file": "chapters/ch-08.md",
+    "part": "Printed catalog"
+  },
+  {
+    "title": "9. Organizing Data",
+    "file": "chapters/ch-09.md",
+    "part": "Printed catalog"
+  },
+  {
+    "title": "10. Simplifying Conditional Logic",
+    "file": "chapters/ch-10.md",
+    "part": "Printed catalog"
+  },
+  {
+    "title": "11. Refactoring APIs",
+    "file": "chapters/ch-11.md",
+    "part": "Printed catalog"
+  },
+  {
+    "title": "12. Dealing with Inheritance",
+    "file": "chapters/ch-12.md",
+    "part": "Printed catalog"
+  }
+]

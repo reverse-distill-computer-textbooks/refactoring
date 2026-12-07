@@ -1,0 +1,22 @@
+[
+  {
+    "title": "1. Refactoring: A First Example",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Principles in Refactoring",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. Bad Smells in Code",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Building Tests",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. Introducing the Catalog",
+    "file": "chapters/ch-05.md"
+  }
+]
